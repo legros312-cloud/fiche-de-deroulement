@@ -289,16 +289,16 @@ td:has(.op-img) .btn-img{padding:3px;border:0;background:none;font-size:12px}
         <div class="section-title">📦 Matériel nécessaire :</div>
         <div class="no-print" style="display: flex; gap: 10px; margin-bottom: 10px;">
             <select id="equipSelect" onchange="checkOtherOption(this)" style="max-width: 250px;">
-                <option value="">-- Choisir --</option>
+                <option value="" selected="selected">-- Choisir --</option>
                 <option value="Équerre">Équerre</option>
-                <option value="Mètre" selected="selected">Mètre</option>
+                <option value="Mètre">Mètre</option>
                 <option value="Scie">Scie</option>
                 <option value="Autre">Autre...</option>
             </select>
             <input type="text" id="otherEquipInput" placeholder="Préciser..." style="display: none; max-width: 200px;" value="">
             <button class="btn btn-add" onclick="addEquipment()">Ajouter</button>
         </div>
-        <div class="equip-list" id="equipList"></div>
+        <div class="equip-list" id="equipList"><div class="equip-item"><span>Scie</span><span class="remove-tag" onclick="this.parentElement.remove()">×</span></div></div>
     </div>
 
     <div class="section-box box-objectives">
@@ -325,7 +325,11 @@ td:has(.op-img) .btn-img{padding:3px;border:0;background:none;font-size:12px}
                     <td><input type="text" class="red-note-input" value="/ 5"></td>
                     <td class="no-print" style="text-align: center;"><button class="btn btn-remove" onclick="this.closest('tr').remove()">X</button></td>
                 </tr>
-            </tbody>
+            <tr>
+            <td><input type="text" placeholder="Critère..." value="c'est"></td>
+            <td><input type="text" class="red-note-input" value="/ 5"></td>
+            <td class="no-print" style="text-align: center;"><button class="btn btn-remove" onclick="this.closest('tr').remove()">X</button></td>
+        </tr></tbody>
         </table>
     </div>
 
